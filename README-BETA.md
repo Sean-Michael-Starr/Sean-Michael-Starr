@@ -1,4 +1,4 @@
-<!-- doc ver 1.28.2-beta -->
+<!-- doc ver 1.29.2-beta -->
 <h1 align="center">SMS</h1>
 <div align="center">
 <img src="https://raw.githubusercontent.com/Sean-Michael-Starr/Sean-Michael-Starr/refs/heads/main/Assets/img/RScityScape.gif">
@@ -41,7 +41,7 @@
 <h3 align="center">TOOLS</h3>
 <div align="center">
 <a href="https://git-scm.com/" target="Git"><img src="https://img.shields.io/badge/Git-F03C2E?logo=git&logoColor=fff&style=for-the-badge" alt="Git"></a> <a href="https://about.gitea.com/" target="Gitea"><img src="https://img.shields.io/badge/Gitea-609926?logo=gitea&logoColor=fff&style=for-the-badge" alt="Gitea"></a>
-<a href="https://neovim.io/" target="NeoVIM"><img src="https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=fff&style=for-the-badge" alt="Neovim"></a> <a href="https://vscodium.com/" target="VSCodium"><img src="https://img.shields.io/badge/VSCodium-2F80ED?logo=vscodium&logoColor=fff&style=for-the-badge" alt="VSCodium"></a> <a href="https://www.libreoffice.org/" target="LibreOffice"><img src="https://img.shields.io/badge/LibreOffice-18A303?logo=libreoffice&logoColor=fff&style=for-the-badge" alt="LibreOffice"></a> 
+<a href="https://neovim.io/" target="NeoVIM"><img src="https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=fff&style=for-the-badge" alt="Neovim"></a> <a href="https://vscodium.com/" target="VSCodium"><img src="https://img.shields.io/badge/VSCodium-2F80ED?logo=vscodium&logoColor=fff&style=for-the-badge" alt="VSCodium"></a> <a href="https://www.libreoffice.org/" target="LibreOffice"><img src="https://img.shields.io/badge/LibreOffice-18A303?logo=libreoffice&logoColor=fff&style=for-the-badge" alt="LibreOffice"></a> <a href="https://www.obsidian.md" target="Obsidian"><img src="https://img.shields.io/badge/Obsidian-7C3AED?logo=obsidian&logoColor=fff&style=for-the-badge" alt="Obsidian"></a>
 </div>
 <h3 align="center">LANGUAGES</h3>
 <div align="center">
