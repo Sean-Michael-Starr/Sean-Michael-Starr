@@ -1,10 +1,10 @@
-<!-- doc ver 1.30.2-beta -->
+<!-- doc ver 1.31.2-beta -->
 <h1 align="center">SMS</h1>
 <div align="center">
 <img src="https://raw.githubusercontent.com/Sean-Michael-Starr/Sean-Michael-Starr/refs/heads/main/Assets/img/RScityScape.gif">
 <br>
 <br>
-<img alt="Static Badge" src="https://img.shields.io/badge/Theme%3A_Dark-Light-black?style=for-the-badge&logo=shields.io&logoColor=black&logoSize=auto&labelColor=white&link=https%3A%2F%2Fwww.github.com%2FSean-Michael-Starr%2FSean-Michael-Starr%2FREADME-LIGHT.md"> <!-- fix link -->
+<a href="https://github.com/Sean-Michael-Starr/Sean-Michael-Starr/blob/main/README-LIGHT.md" target="Light Theme"><img alt="Static Badge" src="https://img.shields.io/badge/Theme%3A_Dark-Light-black?style=for-the-badge&logo=shields.io&logoColor=black&logoSize=auto&labelColor=white&link=https%3A%2F%2Fwww.github.com%2FSean-Michael-Starr%2FSean-Michael-Starr%2FREADME-LIGHT.md"></a>
 </div>
 
 ---
